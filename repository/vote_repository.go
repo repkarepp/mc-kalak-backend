@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/Amierza/mc-kalak-backend/entity"
 	"github.com/google/uuid"
+	"github.com/repkarepp/mc-kalak-backend/entity"
 	"gorm.io/gorm"
 )
 

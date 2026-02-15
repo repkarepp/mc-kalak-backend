@@ -1,10 +1,10 @@
 package routes
 
 import (
-	"github.com/Amierza/mc-kalak-backend/handler"
-	"github.com/Amierza/mc-kalak-backend/jwt"
-	"github.com/Amierza/mc-kalak-backend/middleware"
 	"github.com/gin-gonic/gin"
+	"github.com/repkarepp/mc-kalak-backend/handler"
+	"github.com/repkarepp/mc-kalak-backend/jwt"
+	"github.com/repkarepp/mc-kalak-backend/middleware"
 )
 
 func Upload(route *gin.Engine, uploadHandler handler.IUploadHandler, jwtService jwt.IJWT) {

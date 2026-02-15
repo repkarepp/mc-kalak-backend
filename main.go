@@ -4,15 +4,15 @@ import (
 	"log"
 	"os"
 
-	"github.com/Amierza/mc-kalak-backend/cmd"
-	"github.com/Amierza/mc-kalak-backend/config/database"
-	"github.com/Amierza/mc-kalak-backend/handler"
-	"github.com/Amierza/mc-kalak-backend/jwt"
-	"github.com/Amierza/mc-kalak-backend/middleware"
-	"github.com/Amierza/mc-kalak-backend/repository"
-	"github.com/Amierza/mc-kalak-backend/routes"
-	"github.com/Amierza/mc-kalak-backend/service"
 	"github.com/gin-gonic/gin"
+	"github.com/repkarepp/mc-kalak-backend/cmd"
+	"github.com/repkarepp/mc-kalak-backend/config/database"
+	"github.com/repkarepp/mc-kalak-backend/handler"
+	"github.com/repkarepp/mc-kalak-backend/jwt"
+	"github.com/repkarepp/mc-kalak-backend/middleware"
+	"github.com/repkarepp/mc-kalak-backend/repository"
+	"github.com/repkarepp/mc-kalak-backend/routes"
+	"github.com/repkarepp/mc-kalak-backend/service"
 )
 
 func main() {

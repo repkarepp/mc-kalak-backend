@@ -1,7 +1,7 @@
 package migrations
 
 import (
-	"github.com/Amierza/mc-kalak-backend/entity"
+	"github.com/repkarepp/mc-kalak-backend/entity"
 	"gorm.io/gorm"
 )
 

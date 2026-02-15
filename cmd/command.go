@@ -4,7 +4,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/Amierza/mc-kalak-backend/migrations"
+	"github.com/repkarepp/mc-kalak-backend/migrations"
 	"gorm.io/gorm"
 )
 

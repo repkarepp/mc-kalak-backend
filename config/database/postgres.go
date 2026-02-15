@@ -5,8 +5,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/Amierza/mc-kalak-backend/constants"
 	"github.com/joho/godotenv"
+	"github.com/repkarepp/mc-kalak-backend/constants"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )

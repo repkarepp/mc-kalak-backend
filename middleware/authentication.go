@@ -4,10 +4,10 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/Amierza/mc-kalak-backend/dto"
-	"github.com/Amierza/mc-kalak-backend/jwt"
-	"github.com/Amierza/mc-kalak-backend/response"
 	"github.com/gin-gonic/gin"
+	"github.com/repkarepp/mc-kalak-backend/dto"
+	"github.com/repkarepp/mc-kalak-backend/jwt"
+	"github.com/repkarepp/mc-kalak-backend/response"
 )
 
 func Authentication(jwtService jwt.IJWT) gin.HandlerFunc {

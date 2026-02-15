@@ -3,10 +3,10 @@ package handler
 import (
 	"net/http"
 
-	"github.com/Amierza/mc-kalak-backend/dto"
-	"github.com/Amierza/mc-kalak-backend/response"
-	"github.com/Amierza/mc-kalak-backend/service"
 	"github.com/gin-gonic/gin"
+	"github.com/repkarepp/mc-kalak-backend/dto"
+	"github.com/repkarepp/mc-kalak-backend/response"
+	"github.com/repkarepp/mc-kalak-backend/service"
 )
 
 type (

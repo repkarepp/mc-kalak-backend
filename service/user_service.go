@@ -4,10 +4,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/Amierza/mc-kalak-backend/dto"
-	"github.com/Amierza/mc-kalak-backend/jwt"
-	"github.com/Amierza/mc-kalak-backend/repository"
 	"github.com/google/uuid"
+	"github.com/repkarepp/mc-kalak-backend/dto"
+	"github.com/repkarepp/mc-kalak-backend/jwt"
+	"github.com/repkarepp/mc-kalak-backend/repository"
 )
 
 type (

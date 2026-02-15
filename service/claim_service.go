@@ -5,13 +5,13 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/Amierza/mc-kalak-backend/dto"
-	"github.com/Amierza/mc-kalak-backend/entity"
-	"github.com/Amierza/mc-kalak-backend/helper"
-	"github.com/Amierza/mc-kalak-backend/jwt"
-	"github.com/Amierza/mc-kalak-backend/repository"
-	"github.com/Amierza/mc-kalak-backend/response"
 	"github.com/google/uuid"
+	"github.com/repkarepp/mc-kalak-backend/dto"
+	"github.com/repkarepp/mc-kalak-backend/entity"
+	"github.com/repkarepp/mc-kalak-backend/helper"
+	"github.com/repkarepp/mc-kalak-backend/jwt"
+	"github.com/repkarepp/mc-kalak-backend/repository"
+	"github.com/repkarepp/mc-kalak-backend/response"
 )
 
 type (

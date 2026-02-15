@@ -3,9 +3,9 @@ package dto
 import (
 	"errors"
 
-	"github.com/Amierza/mc-kalak-backend/entity"
-	"github.com/Amierza/mc-kalak-backend/response"
 	"github.com/google/uuid"
+	"github.com/repkarepp/mc-kalak-backend/entity"
+	"github.com/repkarepp/mc-kalak-backend/response"
 )
 
 const (

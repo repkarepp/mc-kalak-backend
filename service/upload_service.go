@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/Amierza/mc-kalak-backend/dto"
 	"github.com/google/uuid"
+	"github.com/repkarepp/mc-kalak-backend/dto"
 	"go.uber.org/zap"
 )
 

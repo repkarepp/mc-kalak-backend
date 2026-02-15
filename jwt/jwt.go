@@ -5,8 +5,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/Amierza/mc-kalak-backend/dto"
 	"github.com/golang-jwt/jwt/v5"
+	"github.com/repkarepp/mc-kalak-backend/dto"
 )
 
 type (

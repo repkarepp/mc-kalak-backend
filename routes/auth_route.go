@@ -1,9 +1,9 @@
 package routes
 
 import (
-	"github.com/Amierza/mc-kalak-backend/handler"
-	"github.com/Amierza/mc-kalak-backend/jwt"
 	"github.com/gin-gonic/gin"
+	"github.com/repkarepp/mc-kalak-backend/handler"
+	"github.com/repkarepp/mc-kalak-backend/jwt"
 )
 
 func Auth(route *gin.Engine, authHandler handler.IAuthHandler, jwtService jwt.IJWT) {

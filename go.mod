@@ -1,4 +1,4 @@
-module github.com/Amierza/mc-kalak-backend
+module github.com/repkarepp/mc-kalak-backend
 
 go 1.23.2
 
